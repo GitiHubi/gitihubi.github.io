@@ -58,23 +58,23 @@ Earlier, I worked nearly a decade with the [Forensic Services](https://www.pwc.c
 <div class="timeline">
   <div class="timeline-item">
     <div class="timeline-date">2026·12</div>
-    <div class="timeline-content">Excited to share our new Expert Focus paper on risk-based AI auditing with O. Willig, R. Mohagheghi and F. Donini!</div>
+    <div class="timeline-content">Pleased to share our Expert Focus paper on risk-based auditing of AI systems in government with <a href="https://ch.linkedin.com/in/orlando-willig" target="_blank" rel="noopener noreferrer">Orlando Willig</a>, Ramin Mohagheghi and <a href="https://ch.linkedin.com/in/francois-donini-b742b8213" target="_blank" rel="noopener noreferrer">François Donini</a>.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·12</div>
-    <div class="timeline-content">Delighted that our Expert Focus paper on agentic audit procedures with E. Dennochweiler, T. Föhr and K.-U. Marten is out!</div>
+    <div class="timeline-content">Out now in Expert Focus: our paper on audit procedures for the digital audit workforce, co-authored with Emily Dennochweiler, <a href="https://de.linkedin.com/in/dr-tassilo-f%C3%B6hr-330628237" target="_blank" rel="noopener noreferrer">Tassilo Föhr</a> and <a href="https://de.linkedin.com/in/kai-uwe-marten-a9918911a" target="_blank" rel="noopener noreferrer">Kai-Uwe Marten</a>.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·11</div>
-    <div class="timeline-content">New on SSRN: <a href="https://doi.org/10.2139/ssrn.7682593" target="_blank" rel="noopener noreferrer">The Agentic Audit Firm</a>, with M. Dardani, Y. Klinkasorn and M. A. Vasarhelyi!</div>
+    <div class="timeline-content">Excited to share <a href="https://doi.org/10.2139/ssrn.7682593" target="_blank" rel="noopener noreferrer">The Agentic Audit Firm</a>, our new SSRN working paper on digital audit work, with <a href="https://www.linkedin.com/in/melissadardanicpa" target="_blank" rel="noopener noreferrer">Melissa Dardani</a>, <a href="https://www.linkedin.com/in/yanawut-kl" target="_blank" rel="noopener noreferrer">Yanawut Klinkasorn</a> and <a href="https://www.linkedin.com/in/miklos-vasarhelyi-97190a3" target="_blank" rel="noopener noreferrer">Miklos Vasarhelyi</a>.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·09</div>
-    <div class="timeline-content">Happy to share our <a href="https://doi.org/10.2139/ssrn.7412918" target="_blank" rel="noopener noreferrer">research agenda for AI assurance</a> with M. Dardani, K. Moffitt and M. A. Vasarhelyi on SSRN!</div>
+    <div class="timeline-content">Happy to share our new SSRN paper, <a href="https://doi.org/10.2139/ssrn.7412918" target="_blank" rel="noopener noreferrer">A Research Agenda for AI Assurance</a>, co-authored with <a href="https://www.linkedin.com/in/melissadardanicpa" target="_blank" rel="noopener noreferrer">Melissa Dardani</a>, <a href="https://www.linkedin.com/in/kevin-moffitt-56b2208" target="_blank" rel="noopener noreferrer">Kevin Moffitt</a> and <a href="https://www.linkedin.com/in/miklos-vasarhelyi-97190a3" target="_blank" rel="noopener noreferrer">Miklos Vasarhelyi</a>.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·06</div>
-    <div class="timeline-content">Great to teach deep learning with D. Borth at the University of St.Gallen's <a href="https://gserm.org" target="_blank" rel="noopener noreferrer">GSERM Summer School</a>!</div>
+    <div class="timeline-content">Great to be back at the University of St.Gallen's <a href="https://gserm.org" target="_blank" rel="noopener noreferrer">GSERM Summer School</a> to teach Deep Learning Fundamentals and Applications alongside <a href="https://ch.linkedin.com/in/damianborth" target="_blank" rel="noopener noreferrer">Damian Borth</a>.</div>
   </div>
   {% comment %}
   Older news entries (retained for the archive, not displayed).
