@@ -114,7 +114,7 @@ Please see my [Google Scholar](https://scholar.google.com/citations?user=O6V5YkE
 [**Deep Learning Meets Risk-Based Auditing: A Holistic Framework for Leveraging Foundation and Task-Specific Models in Audit Procedures**](https://www.sciencedirect.com/science/article/pii/S146708952500034X){:target="_blank" rel="noopener noreferrer"}<br/>
 T. Föhr, M. Schreyer, K. Moffitt, and K.-U. Marten<br/>
 International Journal of Accounting Information Systems (**IJAIS**) 57, 100758, 2026<br/>
-[[html](https://www.sciencedirect.com/science/article/pii/S146708952500034X)], [[pdf](https://www.sciencedirect.com/science/article/pii/S146708952500034X){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://www.sciencedirect.com/science/article/pii/S146708952500034X)], [[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4488271){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -126,7 +126,7 @@ International Journal of Accounting Information Systems (**IJAIS**) 57, 100758, 
 [**Connecting the Dots: Graph Neural Networks for Auditing Accounting <br/> Journal Entries**](https://publications.aaahq.org/ajpt/article-abstract/doi/10.2308/AJPT-2024-058/23197/Connecting-the-Dots-Graph-Neural-Networks-for?redirectedFrom=fulltext){:target="_blank" rel="noopener noreferrer"}<br/>
 Q. Huang, M. Schreyer, N. R. Michiles Jr., and Miklos A. Vasarhelyi<br/>
 AUDITING: A Journal of Practice & Theory (**AJPT**), 2026<br/>
-[[html](https://publications.aaahq.org/ajpt/article-abstract/doi/10.2308/AJPT-2024-058/23197/Connecting-the-Dots-Graph-Neural-Networks-for?redirectedFrom=fulltext)], [[pdf](https://publications.aaahq.org/ajpt/article-abstract/doi/10.2308/AJPT-2024-058/23197/Connecting-the-Dots-Graph-Neural-Networks-for?redirectedFrom=fulltext){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://publications.aaahq.org/ajpt/article-abstract/doi/10.2308/AJPT-2024-058/23197/Connecting-the-Dots-Graph-Neural-Networks-for?redirectedFrom=fulltext)], [[pdf](https://www.efk.admin.ch/wp-content/uploads/publikationen/fachtexte/20260210_connecting-the-dots_graph-neural-networks-for-auditing-accounting-journal-entries.pdf){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -138,7 +138,7 @@ AUDITING: A Journal of Practice & Theory (**AJPT**), 2026<br/>
 [**Artificial Intelligence Co-Piloted Auditing**](https://www.sciencedirect.com/science/article/abs/pii/S1467089524000319){:target="_blank" rel="noopener noreferrer"}<br/>
 H. Gu, M. Schreyer, K. Moffitt, and Miklos A. Vasarhelyi<br/>
 International Journal of Accounting Information Systems (**IJAIS**) 54, 2024<br/>
-[[html](https://www.sciencedirect.com/science/article/pii/S1467089524000319)], [[pdf](https://www.sciencedirect.com/science/article/abs/pii/S1467089524000319){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://www.sciencedirect.com/science/article/pii/S1467089524000319)], [[preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4444763){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -149,10 +149,10 @@ International Journal of Accounting Information Systems (**IJAIS**) 54, 2024<br/
   <img class="pub-thumb" src="images/kdd_2025.png" alt="Diffusion-Scheduled Denoising Autoencoders for Anomaly Detection in Tabular Data" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
-[**Diffusion-Scheduled Denoising Autoencoders for Anomaly Detection in Tabular Data**](https://dl.acm.org/doi/pdf/10.1145/3711896.3736910){:target="_blank" rel="noopener noreferrer"}<br/>
+[**Diffusion-Scheduled Denoising Autoencoders for Anomaly Detection in Tabular Data**](https://doi.org/10.1145/3711896.3736910){:target="_blank" rel="noopener noreferrer"}<br/>
 T. Sattarov, M. Schreyer, and D. Borth<br/>
 ACM SIGKDD Conference on Knowledge Discovery and Data Mining (**KDD**), 2025<br/>
-[[html](https://dl.acm.org/doi/10.1145/3711896.3736910)], [[pdf](https://dl.acm.org/doi/pdf/10.1145/3711896.3736910){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://doi.org/10.1145/3711896.3736910)], [[pdf](https://arxiv.org/pdf/2508.00758){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -161,10 +161,10 @@ ACM SIGKDD Conference on Knowledge Discovery and Data Mining (**KDD**), 2025<br/
   <img class="pub-thumb" src="images/icaif_2024.png" alt="Imb-FinDiff: Conditional Diffusion Models for Class Imbalance Synthesis of Financial Tabular Data" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
-[**Imb-FinDiff: Conditional Diffusion Models for Class Imbalance Synthesis of Financial Tabular Data**](https://dl.acm.org/doi/pdf/10.1145/3677052.3698659){:target="_blank" rel="noopener noreferrer"}<br/>
+[**Imb-FinDiff: Conditional Diffusion Models for Class Imbalance Synthesis of Financial Tabular Data**](https://doi.org/10.1145/3677052.3698659){:target="_blank" rel="noopener noreferrer"}<br/>
 M. Schreyer, T. Sattarov, A. Sim, and K. Wu<br/>
 ACM International Conference on Artificial Intelligence in Finance (**ICAIF**), 2024<br/>
-[[html](https://dl.acm.org/doi/10.1145/3677052.3698659)], [[pdf](https://dl.acm.org/doi/pdf/10.1145/3677052.3698659){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://doi.org/10.1145/3677052.3698659)], [[pdf](https://sdm.lbl.gov/oapapers/icaif2024-schreyer.pdf){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -345,10 +345,10 @@ Working paper available on **SSRN**, 2026<br/>
   <img class="pub-thumb" src="images/arxiv_2025.png" alt="Artificial Intelligence Agentic Auditing" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
-[**Artificial Intelligence Agentic Auditing**](https://papers.ssrn.com/sol3/Delivery.cfm/4909147.pdf){:target="_blank" rel="noopener noreferrer"}<br/>
+[**Artificial Intelligence Agentic Auditing**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4909147){:target="_blank" rel="noopener noreferrer"}<br/>
 H. Gu, M. Schreyer, K. Moffitt, and Miklos A. Vasarhelyi<br/>
 Preprint available open-access (**SSRN**), 2024<br/>
-[[html](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4909147)], [[pdf](https://papers.ssrn.com/sol3/Delivery.cfm/4909147.pdf){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4909147)]
 
   </div>
 </div>
@@ -398,7 +398,7 @@ EXPERTsuisse, Expert Focus (04), 182-189 (**Expert Focus**), 2026<br/>
 [**Governing the Future Digital Workforce: The Three Lines Model in the Age of Agentic Artificial Intelligence**](https://magmaforskning.econa.no/index.php/magma/article/view/1532/1719){:target="_blank" rel="noopener noreferrer"}<br/>
 T.F. Ruud, M. Schreyer, and Y. Weiser<br/>
 Econa, Magma, 29 (1), 147–158. (**Magma**), 2026<br/>
-[[html](https://magmaforskning.econa.no/index.php/magma/article/view/1532/1737)], [[pdf](https://magmaforskning.econa.no/index.php/magma/article/view/1532/1719){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://magmaforskning.econa.no/index.php/magma/article/view/1532/1737)], [[pdf](https://magmaforskning.econa.no/plugins/generic/pdfJsViewer/pdf.js/web/viewer.html?file=https%3A%2F%2Fmagmaforskning.econa.no%2Findex.php%2Fmagma%2Farticle%2Fdownload%2F1532%2F1719%2F2325){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -410,7 +410,7 @@ Econa, Magma, 29 (1), 147–158. (**Magma**), 2026<br/>
 [**A Graph Says More Than A Thousand Journal Entries - Harnessing Graph Autoencoder Networks in Auditing**](https://alexandria.unisg.ch/handle/20.500.14171/133389){:target="_blank" rel="noopener noreferrer"}<br/>
 Q. Huang, M. Schreyer, N.R. Michiles, and M.A. Vasarhelyi<br/>
 EXPERTsuisse, Expert Focus (12), 653-659 (**Expert Focus**), 2024<br/>
-[[html](https://alexandria.unisg.ch/handle/20.500.14171/133389)]
+[[html](https://alexandria.unisg.ch/handle/20.500.14171/133389)], [[download](https://alexandria.unisg.ch/server/api/core/bitstreams/5592a28a-fdd5-49b8-a937-d6f9255fd780/content){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -419,10 +419,10 @@ EXPERTsuisse, Expert Focus (12), 653-659 (**Expert Focus**), 2024<br/>
   <img class="pub-thumb" src="images/esw_2024a.png" alt="Collective Artificial Intelligence in Auditing - Advancing Audit Models through Federated Learning Without Sharing Proprietary Data" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
-[**Collective Artificial Intelligence in Auditing - Advancing Audit Models through Federated Learning Without Sharing Proprietary Data**](https://drive.proton.me/urls/V4FZSAVVXW#pPFSLltzpXce){:target="_blank" rel="noopener noreferrer"}<br/>
+[**Collective Artificial Intelligence in Auditing - Advancing Audit Models through Federated Learning Without Sharing Proprietary Data**](https://alexandria.unisg.ch/entities/publication/92151247-9607-451f-9877-3b9d0629f14a){:target="_blank" rel="noopener noreferrer"}<br/>
 M. Schreyer, D. Borth, T.F. Ruud, and M.A. Vasarhelyi<br/>
 EXPERTsuisse, Expert Focus (04), 180-186 (**Expert Focus**), 2024<br/>
-[[html](https://drive.proton.me/urls/V4FZSAVVXW#pPFSLltzpXce)], [[pdf](https://drive.proton.me/urls/V4FZSAVVXW#pPFSLltzpXce){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://alexandria.unisg.ch/entities/publication/92151247-9607-451f-9877-3b9d0629f14a)], [[download](https://alexandria.unisg.ch/server/api/core/bitstreams/7461882e-5e44-46e6-a42b-ea0334785fe2/content){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -431,10 +431,10 @@ EXPERTsuisse, Expert Focus (04), 180-186 (**Expert Focus**), 2024<br/>
   <img class="pub-thumb" src="images/esw_2022b_e.png" alt="Artificial Intelligence Enabled Audit Sampling - Learning to Draw Representative Audit Samples from Large-Scale Journal Entry Data" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
-[**Artificial Intelligence Enabled Audit Sampling - Learning to Draw Representative Audit Samples from Large-Scale Journal Entry Data**](https://drive.proton.me/urls/SBEYX0S350#4qLWRnq1mWMR){:target="_blank" rel="noopener noreferrer"}<br/>
+[**Artificial Intelligence Enabled Audit Sampling - Learning to Draw Representative Audit Samples from Large-Scale Journal Entry Data**](https://alexandria.unisg.ch/entities/publication/332dbfbf-9365-41b4-b28d-95688c331756){:target="_blank" rel="noopener noreferrer"}<br/>
 M. Schreyer, A.S. Gierbl, T.F. Ruud, and D. Borth<br/>
 EXPERTsuisse, Expert Focus (04), 106-112 (**Expert Focus**), 2022<br/>
-[[html](https://drive.proton.me/urls/SBEYX0S350#4qLWRnq1mWMR)], [[pdf](https://drive.proton.me/urls/SBEYX0S350#4qLWRnq1mWMR){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://alexandria.unisg.ch/entities/publication/332dbfbf-9365-41b4-b28d-95688c331756)], [[download](https://alexandria.unisg.ch/server/api/core/bitstreams/90cff2dd-2ae0-4a53-9f65-db65957b186e/content){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -443,10 +443,10 @@ EXPERTsuisse, Expert Focus (04), 106-112 (**Expert Focus**), 2022<br/>
   <img class="pub-thumb" src="images/esw_2022a_e.png" alt="Artificial Intelligence in Internal Audit as a Contribution to Effective Governance - Deep-learning Enabled Detection of Anomalies" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
-[**Artificial Intelligence in Internal Audit as a Contribution to Effective Governance - Deep-learning Enabled Detection of Anomalies**](https://drive.proton.me/urls/AK5FMJRYV8#v6WcQEZFnf2V){:target="_blank" rel="noopener noreferrer"}<br/>
+[**Artificial Intelligence in Internal Audit as a Contribution to Effective Governance - Deep-learning Enabled Detection of Anomalies**](https://alexandria.unisg.ch/entities/publication/b1f655b9-9023-4d81-926a-9095953537da){:target="_blank" rel="noopener noreferrer"}<br/>
 M. Schreyer, M. Baumgartner, T.F. Ruud, and D. Borth<br/>
 EXPERTsuisse, Expert Focus (01), 45-50 (**Expert Focus**), 2022<br/>
-[[html](https://drive.proton.me/urls/AK5FMJRYV8#v6WcQEZFnf2V)], [[pdf](https://drive.proton.me/urls/AK5FMJRYV8#v6WcQEZFnf2V){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://alexandria.unisg.ch/entities/publication/b1f655b9-9023-4d81-926a-9095953537da)], [[download](https://alexandria.unisg.ch/server/api/core/bitstreams/2dd9860c-dd49-4e9e-a190-762250738ec8/content){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -496,7 +496,7 @@ Der Betrieb, Nr. 30, 1681-1693, 2023<br/>
 [**Stichprobenauswahl durch die Anwendung von Künstlicher Intelligenz - Lernen repräsentativer Stichproben aus Journalbuchungen**](https://www.alexandria.unisg.ch/server/api/core/bitstreams/22ca409e-6bbd-40ea-850e-954c184cd521/content){:target="_blank" rel="noopener noreferrer"}<br/>
 M. Schreyer, A.S. Gierbl, T.F. Ruud, and D. Borth<br/>
 EXPERTsuisse, Expert Focus (02), 10-18 (**Expert Focus**), 2022<br/>
-[[html](https://www.alexandria.unisg.ch/entities/publication/9635cd9a-009f-41b0-885c-27f55f4bf12c)], [[pdf](https://www.alexandria.unisg.ch/server/api/core/bitstreams/22ca409e-6bbd-40ea-850e-954c184cd521/content){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://www.alexandria.unisg.ch/entities/publication/9635cd9a-009f-41b0-885c-27f55f4bf12c)], [[download](https://www.alexandria.unisg.ch/server/api/core/bitstreams/22ca409e-6bbd-40ea-850e-954c184cd521/content){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -508,7 +508,7 @@ EXPERTsuisse, Expert Focus (02), 10-18 (**Expert Focus**), 2022<br/>
 [**Künstliche Intelligenz im Internal Audit als Beitrag zur Effektiven Governance - Deep-Learning basierte Detektion von Buchungsanomalien**](https://www.alexandria.unisg.ch/server/api/core/bitstreams/bc37514d-5e2e-40a7-9498-54b55ebdc764/content){:target="_blank" rel="noopener noreferrer"}<br/>
 M. Schreyer, M. Baumgartner, T.F. Ruud, and D. Borth<br/>
 EXPERTsuisse, Expert Focus (01), 39-44 (**Expert Focus**), 2022<br/>
-[[html](https://www.alexandria.unisg.ch/entities/publication/ee751b6a-b5b0-4b8a-9a44-91468051e353)], [[pdf](https://www.alexandria.unisg.ch/server/api/core/bitstreams/bc37514d-5e2e-40a7-9498-54b55ebdc764/content){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://www.alexandria.unisg.ch/entities/publication/ee751b6a-b5b0-4b8a-9a44-91468051e353)], [[download](https://www.alexandria.unisg.ch/server/api/core/bitstreams/bc37514d-5e2e-40a7-9498-54b55ebdc764/content){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -532,7 +532,7 @@ Zeitschrift für Internationale Rechnungslegung (07/08), 349-355 (**IRZ**), 2021
 [**Künstliche Intelligenz in der Prüfungspraxis - Eine Bestandsaufnahme aktueller Einsatzmöglichkeiten und Herausforderungen**](https://www.alexandria.unisg.ch/server/api/core/bitstreams/89c29b85-7b6d-4812-8c06-295c8706bebc/content){:target="_blank" rel="noopener noreferrer"}<br/>
 A.S. Gierbl, M. Schreyer, P. Leibfried, and D. Borth<br/>
 EXPERTsuisse, Expert Focus (09), 612-617 (**Expert Focus**), 2020<br/>
-[[html](https://www.alexandria.unisg.ch/entities/publication/2db7c980-9613-4733-ba08-5c0963213311)], [[pdf](https://www.alexandria.unisg.ch/server/api/core/bitstreams/89c29b85-7b6d-4812-8c06-295c8706bebc/content){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://www.alexandria.unisg.ch/entities/publication/2db7c980-9613-4733-ba08-5c0963213311)], [[download](https://www.alexandria.unisg.ch/server/api/core/bitstreams/89c29b85-7b6d-4812-8c06-295c8706bebc/content){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
