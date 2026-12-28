@@ -307,7 +307,7 @@ KDD Workshop on Anomaly Detection in Finance (**KDD**), 2019<br/>
 ### **ArXiv and SSRN Preprints**
 
 <div class="pub-card">
-  <svg class="pub-thumb" viewBox="0 0 112 92" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="112" height="92" fill="#003262"/><path d="M0 5H112" stroke="#fdb515" stroke-width="4"/><text x="12" y="24" font-family="sans-serif" font-size="9" fill="#fdb515" font-weight="bold">2026</text><text x="12" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">SSRN</text><text x="12" y="65" font-family="sans-serif" font-size="9" fill="#fff">Working paper</text></svg>
+  <img class="pub-thumb" src="images/ssrn_2026_agentic.jpg" alt="Journal entry testing value process phases and agentic value chain (Figure 5)" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
 [**The Agentic Audit Firm: Toward a Digital Twin of the Assurance Value Chain**](https://doi.org/10.2139/ssrn.7682593){:target="_blank" rel="noopener noreferrer"}<br/>
@@ -319,7 +319,7 @@ Working paper available on **SSRN**, 2026<br/>
 </div>
 
 <div class="pub-card">
-  <svg class="pub-thumb" viewBox="0 0 112 92" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="112" height="92" fill="#003262"/><path d="M0 5H112" stroke="#fdb515" stroke-width="4"/><text x="12" y="24" font-family="sans-serif" font-size="9" fill="#fdb515" font-weight="bold">2026</text><text x="12" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">SSRN</text><text x="12" y="65" font-family="sans-serif" font-size="9" fill="#fff">Working paper</text></svg>
+  <img class="pub-thumb" src="images/ssrn_2026_assurance.jpg" alt="Proposed research directions for AI assurance across the risk-based audit process (Figure 4)" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
 [**Auditing Artificial Intelligence: A Research Agenda for AI Assurance**](https://doi.org/10.2139/ssrn.7412918){:target="_blank" rel="noopener noreferrer"}<br/>
@@ -357,7 +357,7 @@ Preprint available open-access (**arXiv**), 2024<br/>
 ### **Professional Journal Publications (in English)**
 
 <div class="pub-card">
-  <svg class="pub-thumb" viewBox="0 0 112 92" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="112" height="92" fill="#003262"/><path d="M0 5H112" stroke="#fdb515" stroke-width="4"/><text x="12" y="24" font-family="sans-serif" font-size="9" fill="#fdb515" font-weight="bold">2026</text><text x="12" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">Expert Focus</text><text x="12" y="65" font-family="sans-serif" font-size="9" fill="#fff">December</text></svg>
+  <img class="pub-thumb" src="images/esw_2026_agentic.jpg" alt="Single-agent and multi-agent workflows (Figure 1)" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
 **Reimagining Auditing with Agentic Artificial Intelligence: Designing Audit Procedures for the Digital Audit Workforce**<br/>
@@ -443,7 +443,7 @@ EXPERTsuisse, Expert Focus (01), 45-50 (**Expert Focus**), 2022<br/>
 ### **Professional Journal Publications (in German)**
 
 <div class="pub-card">
-  <svg class="pub-thumb" viewBox="0 0 112 92" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="112" height="92" fill="#003262"/><path d="M0 5H112" stroke="#fdb515" stroke-width="4"/><text x="12" y="24" font-family="sans-serif" font-size="9" fill="#fdb515" font-weight="bold">2026</text><text x="12" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">Expert Focus</text><text x="12" y="65" font-family="sans-serif" font-size="9" fill="#fff">December</text></svg>
+  <img class="pub-thumb" src="images/esw_2026_ai_risk.jpg" alt="AI system lifecycle; illustration from the public Swiss Federal Audit Office report EFK-25732, page 22" title="Source: Eidgenössische Finanzkontrolle, EFK-25732 (23 January 2026), p. 22" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
 **Risikoorientierte Prüfung von Systemen künstlicher Intelligenz: Erkenntnisse der Eidgenössischen Finanzkontrolle aus der Prüfung von KI-Systemen in der Bundesverwaltung**<br/>
