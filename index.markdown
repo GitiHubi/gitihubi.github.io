@@ -58,26 +58,30 @@ Earlier, I worked nearly a decade with the [Forensic Services](https://www.pwc.c
 <div class="timeline">
   <div class="timeline-item">
     <div class="timeline-date">2026·12</div>
-    <div class="timeline-content">Two papers on risk-based auditing of AI systems and agentic AI in audit procedures published in Expert Focus.</div>
+    <div class="timeline-content">Excited to share our new Expert Focus paper on risk-based AI auditing with O. Willig, R. Mohagheghi and F. Donini!</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">2026·12</div>
+    <div class="timeline-content">Delighted that our Expert Focus paper on agentic audit procedures with E. Dennochweiler, T. Föhr and K.-U. Marten is out!</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·11</div>
-    <div class="timeline-content">Our working paper <a href="https://doi.org/10.2139/ssrn.7682593" target="_blank" rel="noopener noreferrer">The Agentic Audit Firm: Toward a Digital Twin of the Assurance Value Chain</a> available on SSRN.</div>
+    <div class="timeline-content">New on SSRN: <a href="https://doi.org/10.2139/ssrn.7682593" target="_blank" rel="noopener noreferrer">The Agentic Audit Firm</a>, with M. Dardani, Y. Klinkasorn and M. A. Vasarhelyi!</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·09</div>
-    <div class="timeline-content">Our working paper <a href="https://doi.org/10.2139/ssrn.7412918" target="_blank" rel="noopener noreferrer">Auditing Artificial Intelligence: A Research Agenda for AI Assurance</a> available on SSRN.</div>
+    <div class="timeline-content">Happy to share our <a href="https://doi.org/10.2139/ssrn.7412918" target="_blank" rel="noopener noreferrer">research agenda for AI assurance</a> with M. Dardani, K. Moffitt and M. A. Vasarhelyi on SSRN!</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·06</div>
-    <div class="timeline-content">Taught the 2026 deep-learning fundamentals and applications class with D. Borth at the University of St. Gallen's <a href="https://gserm.org" target="_blank" rel="noopener noreferrer">GSERM Summer School</a>.</div>
+    <div class="timeline-content">Great to teach deep learning with D. Borth at the University of St.Gallen's <a href="https://gserm.org" target="_blank" rel="noopener noreferrer">GSERM Summer School</a>!</div>
   </div>
+  {% comment %}
+  Older news entries (retained for the archive, not displayed).
   <div class="timeline-item">
     <div class="timeline-date">2026·04</div>
     <div class="timeline-content">Paper on building AI agents in supreme audit institutions with O. Willig accepted for publication in the <a href="https://www.efk.admin.ch/wp-content/uploads/publikationen/fachtexte/2026_04_building_a_future_digital_audit_workforce.pdf" target="_blank" rel="noopener noreferrer">Swiss CPA Journal (Expert Focus)</a>.</div>
   </div>
-  {% comment %}
-  Older news entries (retained for the archive, not displayed).
   <div class="timeline-item">
     <div class="timeline-date">2026·03</div>
     <div class="timeline-content">Paper on AI governance and the three lines model with Y. Weiser and T.F. Ruud accepted for publication in the <a href="https://magmaforskning.econa.no/index.php/magma/article/view/1532" target="_blank" rel="noopener noreferrer">Norwegian Magma Journal</a>.</div>
@@ -90,7 +94,7 @@ Earlier, I worked nearly a decade with the [Forensic Services](https://www.pwc.c
     <div class="timeline-date">2026·02</div>
     <div class="timeline-content">Paper on graph neural networks with Q. Huang, N. R. Michiles Jr., and Miklos A. Vasarhelyi accepted for publication in <a href="https://publications.aaahq.org/ajpt/article-abstract/doi/10.2308/AJPT-2024-058/23197/Connecting-the-Dots-Graph-Neural-Networks-for" target="_blank" rel="noopener noreferrer">AUDITING: A Journal of Practice &amp; Theory (AJPT)</a>.</div>
   </div>
-  {% endcomment %}
+    {% endcomment %}
 </div>
 
 ## Selected Publications
