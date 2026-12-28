@@ -20,7 +20,9 @@ layout: home
 
 ## About Me
 
-Since 2024, I'm advancing the application of AI in auditing at the [Swiss Federal Audit Office (SFAO)](https://www.efk.admin.ch/). In the SFAO we design, build, and deploy novel auditing methodologies to improve the effectiveness and analytical depth of public-sector audits. We further examine AI systems used in the public administration for reliability, transparency, and compliance.
+Since 2024, I have been working on the application of AI in auditing at the [Swiss Federal Audit Office (SFAO)](https://www.efk.admin.ch/). At the SFAO, we design, build, and deploy novel auditing methodologies to improve the effectiveness and analytical depth of public-sector audits. We further examine AI systems used in the public administration for reliability, transparency, and compliance.
+
+From August to December 2026, I returned to the [Rutgers Accounting Research Center and CARLab](https://www.business.rutgers.edu/accounting-research-center) at Rutgers Business School as a visiting research scholar, focusing on agentic AI in auditing and AI assurance.
 
 Before joining the SFAO, I conducted research at the [International Computer Science Institute (ICSI)](https://www.icsi.berkeley.edu/icsi/) as a [DAAD IFI](https://www.daad.de/en/) Fellow, collaborating with [Kesheng Wu](https://scholar.google.com/citations?user=ju1z14aMmRkC) and [Alex Sim](https://scholar.google.com/citations?user=uxj3xO0AAAAJ&hl=en) at [Lawrence Berkeley National Laboratory](https://www.lbl.gov/) and [UC Berkeley](https://www.berkeley.edu/) on agentic audit methods and frameworks.
 
@@ -55,8 +57,20 @@ Earlier, I worked nearly a decade with the [Forensic Services](https://www.pwc.c
 
 <div class="timeline">
   <div class="timeline-item">
-    <div class="timeline-date">2026·07</div>
-    <div class="timeline-content">Paper on deep-learning in auditing with T. Foehr and K.-U. Marten accepted for publication in <a href="https://www.sciencedirect.com/science/article/pii/S146708952500034X" target="_blank" rel="noopener noreferrer">International Journal of Accounting Information Systems (IJAIS)</a>.</div>
+    <div class="timeline-date">2026·12</div>
+    <div class="timeline-content">Two papers on risk-based auditing of AI systems and agentic AI in audit procedures published in Expert Focus.</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">2026·12</div>
+    <div class="timeline-content">Our paper on deep learning in risk-based auditing with T. Föhr, K. Moffitt, and K.-U. Marten published in the <a href="https://doi.org/10.1016/j.accinf.2025.100758" target="_blank" rel="noopener noreferrer">International Journal of Accounting Information Systems (IJAIS)</a>.</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">2026·11</div>
+    <div class="timeline-content">Our working paper <a href="https://doi.org/10.2139/ssrn.7682593" target="_blank" rel="noopener noreferrer">The Agentic Audit Firm: Toward a Digital Twin of the Assurance Value Chain</a> available on SSRN.</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">2026·09</div>
+    <div class="timeline-content">Our working paper <a href="https://doi.org/10.2139/ssrn.7412918" target="_blank" rel="noopener noreferrer">Auditing Artificial Intelligence: A Research Agenda for AI Assurance</a> available on SSRN.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·06</div>
@@ -72,13 +86,13 @@ Earlier, I worked nearly a decade with the [Forensic Services](https://www.pwc.c
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·02</div>
-    <div class="timeline-content">Paper on graph neural networks with Q. Huang, N. R. Michiles Jr., and Miklos A. Vasarhelyi accepted for publication in <a href="https://publications.aaahq.org/ajpt/article-abstract/doi/10.2308/AJPT-2024-058/23197/Connecting-the-Dots-Graph-Neural-Networks-for" target="_blank" rel="noopener noreferrer">A Journal of Theory and Practice (AJPT)</a>.</div>
+    <div class="timeline-content">Paper on graph neural networks with Q. Huang, N. R. Michiles Jr., and Miklos A. Vasarhelyi accepted for publication in <a href="https://publications.aaahq.org/ajpt/article-abstract/doi/10.2308/AJPT-2024-058/23197/Connecting-the-Dots-Graph-Neural-Networks-for" target="_blank" rel="noopener noreferrer">AUDITING: A Journal of Practice &amp; Theory (AJPT)</a>.</div>
   </div>
 </div>
 
 ## Selected Publications
 
-Please see my [Google Scholar](https://scholar.google.com/citations?user=O6V5YkEAAAAJ&hl=en) for a more up to date list.
+Please see my [Google Scholar](https://scholar.google.com/citations?user=O6V5YkEAAAAJ&hl=en) for a more up-to-date list.
 
 ### **Journal Publications**
 
@@ -88,7 +102,7 @@ Please see my [Google Scholar](https://scholar.google.com/citations?user=O6V5YkE
 
 [**Deep Learning Meets Risk-Based Auditing: A Holistic Framework for Leveraging Foundation and Task-Specific Models in Audit Procedures**](https://www.sciencedirect.com/science/article/pii/S146708952500034X){:target="_blank" rel="noopener noreferrer"}<br/>
 T. Föhr, M. Schreyer, K. Moffitt, and K.-U. Marten<br/>
-International Journal of Accounting Information Systems (**IJAIS**) 57, 2026<br/>
+International Journal of Accounting Information Systems (**IJAIS**) 57, 100758, 2026<br/>
 [[html](https://www.sciencedirect.com/science/article/pii/S146708952500034X)], [[pdf](https://www.sciencedirect.com/science/article/pii/S146708952500034X){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
@@ -293,6 +307,30 @@ KDD Workshop on Anomaly Detection in Finance (**KDD**), 2019<br/>
 ### **ArXiv and SSRN Preprints**
 
 <div class="pub-card">
+  <svg class="pub-thumb" viewBox="0 0 112 92" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="112" height="92" fill="#003262"/><path d="M0 5H112" stroke="#fdb515" stroke-width="4"/><text x="12" y="24" font-family="sans-serif" font-size="9" fill="#fdb515" font-weight="bold">2026</text><text x="12" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">SSRN</text><text x="12" y="65" font-family="sans-serif" font-size="9" fill="#fff">Working paper</text></svg>
+  <div class="pub-card-body" markdown="1">
+
+[**The Agentic Audit Firm: Toward a Digital Twin of the Assurance Value Chain**](https://doi.org/10.2139/ssrn.7682593){:target="_blank" rel="noopener noreferrer"}<br/>
+M. Schreyer, M. Dardani, Y. Klinkasorn, and Miklos A. Vasarhelyi<br/>
+Working paper available on **SSRN**, 2026<br/>
+[[SSRN](https://doi.org/10.2139/ssrn.7682593){:target="_blank" rel="noopener noreferrer"}]
+
+  </div>
+</div>
+
+<div class="pub-card">
+  <svg class="pub-thumb" viewBox="0 0 112 92" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="112" height="92" fill="#003262"/><path d="M0 5H112" stroke="#fdb515" stroke-width="4"/><text x="12" y="24" font-family="sans-serif" font-size="9" fill="#fdb515" font-weight="bold">2026</text><text x="12" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">SSRN</text><text x="12" y="65" font-family="sans-serif" font-size="9" fill="#fff">Working paper</text></svg>
+  <div class="pub-card-body" markdown="1">
+
+[**Auditing Artificial Intelligence: A Research Agenda for AI Assurance**](https://doi.org/10.2139/ssrn.7412918){:target="_blank" rel="noopener noreferrer"}<br/>
+M. Schreyer, M. Dardani, K. Moffitt, and Miklos A. Vasarhelyi<br/>
+Working paper available on **SSRN**, 2026<br/>
+[[SSRN](https://doi.org/10.2139/ssrn.7412918){:target="_blank" rel="noopener noreferrer"}]
+
+  </div>
+</div>
+
+<div class="pub-card">
   <img class="pub-thumb" src="images/arxiv_2025.png" alt="Artificial Intelligence Agentic Auditing" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
@@ -319,13 +357,25 @@ Preprint available open-access (**arXiv**), 2024<br/>
 ### **Professional Journal Publications (in English)**
 
 <div class="pub-card">
+  <svg class="pub-thumb" viewBox="0 0 112 92" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="112" height="92" fill="#003262"/><path d="M0 5H112" stroke="#fdb515" stroke-width="4"/><text x="12" y="24" font-family="sans-serif" font-size="9" fill="#fdb515" font-weight="bold">2026</text><text x="12" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">Expert Focus</text><text x="12" y="65" font-family="sans-serif" font-size="9" fill="#fff">December</text></svg>
+  <div class="pub-card-body" markdown="1">
+
+**Reimagining Auditing with Agentic Artificial Intelligence: Designing Audit Procedures for the Digital Audit Workforce**<br/>
+E. Dennochweiler, T. Föhr, M. Schreyer, and K.-U. Marten<br/>
+EXPERTsuisse, Expert Focus (12), 648-656 (**Expert Focus**), 2026<br/>
+[non open access]
+
+  </div>
+</div>
+
+<div class="pub-card">
   <img class="pub-thumb" src="images/esw_2026.png" alt="Building a Future Digital Audit Workforce - Equipping artificial intelligence (AI) agents with computer aided audit tools (CAATs)" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
-[**Building a Future Digital Audit Workforce - Equipping Artificial Intelligence (AI) Agents with Computer Aided Audit Tools (CAATs)**](https://alexandria.unisg.ch/server/api/core/bitstreams/1f5b6449-9e23-4779-b56b-bf5d74728e7b/content?authentication-token=eyJhbGciOiJIUzI1NiJ9.eyJlaWQiOiJmMWEwMDJkOC1jYzM0LTRlMDYtODRhZi0wYjc3ZTE4YTA2YjMiLCJzZyI6W10sImF1dGhlbnRpY2F0aW9uTWV0aG9kIjoib2lkYyIsIm1hY2hpbmUiOmZhbHNlLCJleHAiOjE3ODU1MjI4MjcsInVzZXJBZ3JlZW1lbnRBY2NlcHRlZCI6InRydWUifQ.jb9lokr7RFeCuCb0rWXN9AQV00xGxxwY0dOSa1YxTCo){:target="_blank" rel="noopener noreferrer"}<br/>
+[**Building a Future Digital Audit Workforce - Equipping Artificial Intelligence (AI) Agents with Computer Aided Audit Tools (CAATs)**](https://www.efk.admin.ch/wp-content/uploads/publikationen/fachtexte/2026_04_building_a_future_digital_audit_workforce.pdf){:target="_blank" rel="noopener noreferrer"}<br/>
 O. Willig and M. Schreyer<br/>
 EXPERTsuisse, Expert Focus (04), 182-189 (**Expert Focus**), 2026<br/>
-[[html](https://alexandria.unisg.ch/handle/20.500.14171/133422)], [[pdf](https://alexandria.unisg.ch/server/api/core/bitstreams/1f5b6449-9e23-4779-b56b-bf5d74728e7b/content?authentication-token=eyJhbGciOiJIUzI1NiJ9.eyJlaWQiOiJmMWEwMDJkOC1jYzM0LTRlMDYtODRhZi0wYjc3ZTE4YTA2YjMiLCJzZyI6W10sImF1dGhlbnRpY2F0aW9uTWV0aG9kIjoib2lkYyIsIm1hY2hpbmUiOmZhbHNlLCJleHAiOjE3ODU1MjI4MjcsInVzZXJBZ3JlZW1lbnRBY2NlcHRlZCI6InRydWUifQ.jb9lokr7RFeCuCb0rWXN9AQV00xGxxwY0dOSa1YxTCo){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://alexandria.unisg.ch/handle/20.500.14171/133422)], [[pdf](https://www.efk.admin.ch/wp-content/uploads/publikationen/fachtexte/2026_04_building_a_future_digital_audit_workforce.pdf){:target="_blank" rel="noopener noreferrer"}]
 
   </div>
 </div>
@@ -346,10 +396,10 @@ Econa, Magma, 29 (1), 147–158. (**Magma**), 2026<br/>
   <img class="pub-thumb" src="images/esw_2024b.png" alt="A Graph Says More Than A Thousand Journal Entries - Harnessing Graph Autoencoder Networks in Auditing" loading="lazy">
   <div class="pub-card-body" markdown="1">
 
-[**A Graph Says More Than A Thousand Journal Entries - Harnessing Graph Autoencoder Networks in Auditing**](https://alexandria.unisg.ch/server/api/core/bitstreams/5592a28a-fdd5-49b8-a937-d6f9255fd780/content?authentication-token=eyJhbGciOiJIUzI1NiJ9.eyJlaWQiOiJmMWEwMDJkOC1jYzM0LTRlMDYtODRhZi0wYjc3ZTE4YTA2YjMiLCJzZyI6W10sImF1dGhlbnRpY2F0aW9uTWV0aG9kIjoib2lkYyIsIm1hY2hpbmUiOmZhbHNlLCJleHAiOjE3ODU1MTM2NjEsInVzZXJBZ3JlZW1lbnRBY2NlcHRlZCI6InRydWUifQ.NgDiaVkD2ijKHfrXzOREYiKrCk5cp57HUI23poklbBU){:target="_blank" rel="noopener noreferrer"}<br/>
+[**A Graph Says More Than A Thousand Journal Entries - Harnessing Graph Autoencoder Networks in Auditing**](https://alexandria.unisg.ch/handle/20.500.14171/133389){:target="_blank" rel="noopener noreferrer"}<br/>
 Q. Huang, M. Schreyer, N.R. Michiles, and M.A. Vasarhelyi<br/>
 EXPERTsuisse, Expert Focus (12), 653-659 (**Expert Focus**), 2024<br/>
-[[html](https://alexandria.unisg.ch/handle/20.500.14171/133389)], [[pdf](https://alexandria.unisg.ch/server/api/core/bitstreams/5592a28a-fdd5-49b8-a937-d6f9255fd780/content?authentication-token=eyJhbGciOiJIUzI1NiJ9.eyJlaWQiOiJmMWEwMDJkOC1jYzM0LTRlMDYtODRhZi0wYjc3ZTE4YTA2YjMiLCJzZyI6W10sImF1dGhlbnRpY2F0aW9uTWV0aG9kIjoib2lkYyIsIm1hY2hpbmUiOmZhbHNlLCJleHAiOjE3ODU1MTM2NjEsInVzZXJBZ3JlZW1lbnRBY2NlcHRlZCI6InRydWUifQ.NgDiaVkD2ijKHfrXzOREYiKrCk5cp57HUI23poklbBU){:target="_blank" rel="noopener noreferrer"}]
+[[html](https://alexandria.unisg.ch/handle/20.500.14171/133389)]
 
   </div>
 </div>
@@ -391,6 +441,18 @@ EXPERTsuisse, Expert Focus (01), 45-50 (**Expert Focus**), 2022<br/>
 </div>
 
 ### **Professional Journal Publications (in German)**
+
+<div class="pub-card">
+  <svg class="pub-thumb" viewBox="0 0 112 92" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="112" height="92" fill="#003262"/><path d="M0 5H112" stroke="#fdb515" stroke-width="4"/><text x="12" y="24" font-family="sans-serif" font-size="9" fill="#fdb515" font-weight="bold">2026</text><text x="12" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">Expert Focus</text><text x="12" y="65" font-family="sans-serif" font-size="9" fill="#fff">December</text></svg>
+  <div class="pub-card-body" markdown="1">
+
+**Risikoorientierte Prüfung von Systemen künstlicher Intelligenz: Erkenntnisse der Eidgenössischen Finanzkontrolle aus der Prüfung von KI-Systemen in der Bundesverwaltung**<br/>
+M. Schreyer, O. Willig, R. Mohagheghi, and F. Donini<br/>
+EXPERTsuisse, Expert Focus (12), 634-640 (**Expert Focus**), 2026<br/>
+[non open access]
+
+  </div>
+</div>
 
 <div class="pub-card">
   <img class="pub-thumb" src="images/wpg_2025.png" alt="Agentische Künstliche Intelligenz in der Wirtschaftsprüfung" loading="lazy">
@@ -486,7 +548,7 @@ WPg - Die Wirtschaftsprüfung 72, 674-681 (**WPg**), 2018<br/>
     </div>
     <div class="timeline-content" markdown="1">
 
-**Deep Learning Fundamentals and Applications**, University of St.Gallen (HSG), [GSERM Summer School on Emperical Research Methods](https://gserm.org/).
+**Deep Learning Fundamentals and Applications**, University of St.Gallen (HSG), [GSERM Summer School on Empirical Research Methods](https://gserm.org/).
 
   </div>
   </div>
@@ -535,6 +597,6 @@ WPg - Die Wirtschaftsprüfung 72, 674-681 (**WPg**), 2018<br/>
   </div>
 </div>
 <br/>
-Last updated: July 21, 2026 (using [Anthropic's](https://www.anthropic.com) Claude Code)
+Last updated: December 28, 2026
 
 ---
