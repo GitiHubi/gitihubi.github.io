@@ -61,10 +61,6 @@ Earlier, I worked nearly a decade with the [Forensic Services](https://www.pwc.c
     <div class="timeline-content">Two papers on risk-based auditing of AI systems and agentic AI in audit procedures published in Expert Focus.</div>
   </div>
   <div class="timeline-item">
-    <div class="timeline-date">2026·12</div>
-    <div class="timeline-content">Our paper on deep learning in risk-based auditing with T. Föhr, K. Moffitt, and K.-U. Marten published in the <a href="https://doi.org/10.1016/j.accinf.2025.100758" target="_blank" rel="noopener noreferrer">International Journal of Accounting Information Systems (IJAIS)</a>.</div>
-  </div>
-  <div class="timeline-item">
     <div class="timeline-date">2026·11</div>
     <div class="timeline-content">Our working paper <a href="https://doi.org/10.2139/ssrn.7682593" target="_blank" rel="noopener noreferrer">The Agentic Audit Firm: Toward a Digital Twin of the Assurance Value Chain</a> available on SSRN.</div>
   </div>
@@ -83,6 +79,10 @@ Earlier, I worked nearly a decade with the [Forensic Services](https://www.pwc.c
   <div class="timeline-item">
     <div class="timeline-date">2026·03</div>
     <div class="timeline-content">Paper on AI governance and the three lines model with Y. Weiser and T.F. Ruud accepted for publication in the <a href="https://magmaforskning.econa.no/index.php/magma/article/view/1532" target="_blank" rel="noopener noreferrer">Norwegian Magma Journal</a>.</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">2026·02</div>
+    <div class="timeline-content">Our paper on deep learning in risk-based auditing with T. Föhr, K. Moffitt, and K.-U. Marten published online in the <a href="https://doi.org/10.1016/j.accinf.2025.100758" target="_blank" rel="noopener noreferrer">International Journal of Accounting Information Systems (IJAIS)</a>.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026·02</div>
