@@ -76,6 +76,8 @@ Earlier, I worked nearly a decade with the [Forensic Services](https://www.pwc.c
     <div class="timeline-date">2026·04</div>
     <div class="timeline-content">Paper on building AI agents in supreme audit institutions with O. Willig accepted for publication in the <a href="https://www.efk.admin.ch/wp-content/uploads/publikationen/fachtexte/2026_04_building_a_future_digital_audit_workforce.pdf" target="_blank" rel="noopener noreferrer">Swiss CPA Journal (Expert Focus)</a>.</div>
   </div>
+  {% comment %}
+  Older news entries (retained for the archive, not displayed).
   <div class="timeline-item">
     <div class="timeline-date">2026·03</div>
     <div class="timeline-content">Paper on AI governance and the three lines model with Y. Weiser and T.F. Ruud accepted for publication in the <a href="https://magmaforskning.econa.no/index.php/magma/article/view/1532" target="_blank" rel="noopener noreferrer">Norwegian Magma Journal</a>.</div>
@@ -88,6 +90,7 @@ Earlier, I worked nearly a decade with the [Forensic Services](https://www.pwc.c
     <div class="timeline-date">2026·02</div>
     <div class="timeline-content">Paper on graph neural networks with Q. Huang, N. R. Michiles Jr., and Miklos A. Vasarhelyi accepted for publication in <a href="https://publications.aaahq.org/ajpt/article-abstract/doi/10.2308/AJPT-2024-058/23197/Connecting-the-Dots-Graph-Neural-Networks-for" target="_blank" rel="noopener noreferrer">AUDITING: A Journal of Practice &amp; Theory (AJPT)</a>.</div>
   </div>
+  {% endcomment %}
 </div>
 
 ## Selected Publications
